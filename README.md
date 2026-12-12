@@ -1,2 +1,2 @@
-# secplus-jeopardy
-Test your knowledge in CompTIA Security+ Jeopardy
+# secplus-trivia
+Test your knowledge in CompTIA Security+ topics.
